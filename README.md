@@ -1,5 +1,11 @@
 # My-Firefox-Bookmark-Tree
 
+<a name="project-top"></a>
+
+<p align="center"><img src=".github/readme-banner.svg" width="100%" alt="Firefox / Python — A map of your bookmarks"></p>
+
+<p align="center"><a href="#guide-1">用法</a> &nbsp; · &nbsp; <a href="#guide-2">输出示例</a></p>
+
 ## 从 Firefox 书签导出 Tree
 
 项目内提供了一个 Python 脚本：`src/extract_bookmark_tree.py`
@@ -10,6 +16,8 @@
 - 提取 `书签工具栏` 的文件夹层级
 - 忽略具体书签链接，仅保留目录结构
 - 按下面示例中的 Tree 文本格式输出
+
+<a name="guide-1"></a>
 
 ### 用法
 
@@ -36,6 +44,8 @@ python src/extract_bookmark_tree.py -r 书签工具栏
 ```bash
 python src/extract_bookmark_tree.py -o output/tree.txt
 ```
+
+<a name="guide-2"></a>
 
 ### 输出示例
 
@@ -294,3 +304,7 @@ python src/extract_bookmark_tree.py -o output/tree.txt
    ├─ エッチ資料
    └─ コミュニティ
 ```
+
+---
+
+<p align="center"><a href="https://github.com/100pangci">100pangci</a> &nbsp; · &nbsp; <a href="#project-top">↑ My-Firefox-Bookmark-Tree</a></p>
