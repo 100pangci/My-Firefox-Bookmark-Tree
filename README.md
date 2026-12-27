@@ -21,6 +21,8 @@
 
 ### 用法
 
+先从 Firefox 导出 **HTML** 书签文件，按 UTF-8 保存。脚本只依赖 Python 3 标准库。下列命令从仓库根目录运行。省略 `-i` 时，脚本会根据自身位置寻找仓库中的 `output/bookmarks.html`。手动给出的相对路径则以当前工作目录为准。
+
 直接输出到终端：
 
 ```bash
@@ -44,6 +46,16 @@ python src/extract_bookmark_tree.py -r 书签工具栏
 ```bash
 python src/extract_bookmark_tree.py -o output/tree.txt
 ```
+
+如果导出文件里的工具栏叫 `Bookmarks Toolbar`，可以一次指定三个参数：
+
+```bash
+python src/extract_bookmark_tree.py --input output/bookmarks.html --root-name "Bookmarks Toolbar" --output output/tree.txt
+```
+
+- `--root-name` 使用 HTML 中的文件夹名称，区分大小写。遇到重名时只取深度优先遍历中第一个匹配的目录。提示“未找到目标文件夹”时，先核对导出文件里的 `<H3>` 标题。
+- `--output` 以 UTF-8 覆盖目标文件，父目录需要事先存在。请和输入文件使用不同路径。
+- 输入读取失败或找不到根目录时，脚本将错误写到标准错误并返回 `1`。
 
 <a name="guide-2"></a>
 
